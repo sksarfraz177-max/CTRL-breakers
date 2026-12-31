@@ -1,0 +1,9 @@
+// Storage can be blocked in some browsers and previews.
+export const store = {
+  get(k: string) {
+    try { return localStorage.getItem(k) } catch { return null }
+  },
+  set(k: string, v: string) {
+    try { localStorage.setItem(k, v) } catch { /* keep working without it */ }
+  },
+}

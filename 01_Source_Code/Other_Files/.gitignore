@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+backend/.pytest_cache/
+
+# Node & frontend build outputs
+node_modules/
+dist/
+dist-demo/
+build/
+frontend/dist-demo/
+demo.html
+*.tsbuildinfo
+
+# Environment secrets & keys
+.env
+.env.*
+!.env.example
+.secret_key
+*.pem
+*.key
+
+# Databases & journals
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.db-journal
+backend/hackfusion.db
+db_backups/
+demo_live_run/
+
+# Uploads & evidence directories
+uploads/
+backend/demo_uploads/
+backend/demo_uploads_judges/
+backend/demo_uploads_presentation/
+backend/=ro
+
+# Model caches & local logs/backups
+.cache/
+*.log
+*.bak
+
+# Editors & OS
+.vscode/
+.DS_Store
+Thumbs.db

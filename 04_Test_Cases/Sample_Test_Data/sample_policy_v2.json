@@ -1,0 +1,31 @@
+{
+  "name": "Sample V2 Water Policy (Dynamic Intake Fields)",
+  "note": "Demonstrates configurable V2-V4 dynamic custom_fields and 4-tier escalation rules.",
+  "category": "water",
+  "sla_hours": 24,
+  "escalation_tiers": [
+    { "after_pct": 50, "target_role": "officer", "action": "officer_reminder" },
+    { "after_pct": 75, "target_role": "supervisor", "action": "supervisor_escalation" },
+    { "after_pct": 100, "target_role": "senior_officer", "action": "senior_escalation" }
+  ],
+  "custom_fields": [
+    {
+      "key": "supply_impact",
+      "type": "select",
+      "label": "Supply Impact",
+      "label_hi": "आपूर्ति प्रभाव",
+      "label_mr": "पुरवठा परिणाम",
+      "required": true,
+      "options": ["no_water", "low_pressure"]
+    },
+    {
+      "key": "hours_without_water",
+      "type": "number",
+      "label": "Hours without water",
+      "required": true,
+      "min": 1,
+      "max": 240,
+      "show_when": { "field": "supply_impact", "equals": "no_water" }
+    }
+  ]
+}

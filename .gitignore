@@ -1,0 +1,63 @@
+# LokSphere (CTRL_BREAKERS) Submission .gitignore
+# Excludes virtual environments, bytecode caches, Node builds, databases, secrets, and local uploads.
+
+# Python virtual environments & caches
+.venv/
+venv/
+01_Source_Code/Backend/.venv/
+**/__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+**/.pytest_cache/
+
+# Node & frontend build outputs
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+dist-demo/
+build/
+.vite/
+*.tsbuildinfo
+
+# Environment secrets & signing keys
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+.secret_key
+**/.secret_key
+*.pem
+*.key
+
+# Databases & SQLite journals
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+db_backups/
+demo_live_run/
+
+# Uploads & evidence storage
+uploads/
+**/uploads/
+**/demo_uploads/
+**/demo_uploads_judges/
+**/demo_uploads_presentation/
+
+# Stray artifacts, model caches & logs
+=ro
+**/=ro
+.cache/
+*.log
+*.bak
+
+# Editors & OS metadata
+.vscode/
+.DS_Store
+Thumbs.db

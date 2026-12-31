@@ -1,0 +1,18 @@
+{
+  "name": "LokSphere — Connecting Citizens. Resolving Grievances.",
+  "short_name": "LokSphere",
+  "description": "Multilingual offline-ready civic grievance redressal portal.",
+  "start_url": "/#/register",
+  "display": "standalone",
+  "background_color": "#f4f6f9",
+  "theme_color": "#0f2d59",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

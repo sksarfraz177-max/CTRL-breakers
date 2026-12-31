@@ -1,0 +1,19 @@
+# Core dependencies (required for SQLite local development and demo)
+fastapi==0.168.4
+uvicorn[standard]==0.58.0
+sqlalchemy==2.1.10
+alembic==1.20.1
+pydantic==2.14.4
+python-multipart==0.0.37
+pillow==13.0.0
+httpx==0.29.0
+langgraph==1.3.6
+pytest==9.2.0
+
+# Local automatic multilingual speech-to-text (default WHISPER_MODEL=tiny, int8 CPU):
+faster-whisper==1.2.1
+
+# Optional self-hosted production dependencies (also available via requirements-prod.txt):
+# psycopg[binary]>=3.2,<4.0
+# redis>=5.2,<6.0
+# gunicorn>=23.0,<24.0

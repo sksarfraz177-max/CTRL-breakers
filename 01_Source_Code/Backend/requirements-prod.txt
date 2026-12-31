@@ -1,0 +1,7 @@
+# Optional production bundle for self-hosted PostgreSQL + Redis + multi-worker Gunicorn.
+# Install with: pip install -r requirements-prod.txt
+# Zero paid services required. SQLite local development only needs requirements.txt.
+-r requirements.txt
+psycopg[binary]>=3.2,<4.0
+redis>=5.2,<6.0
+gunicorn>=23.0,<24.0
